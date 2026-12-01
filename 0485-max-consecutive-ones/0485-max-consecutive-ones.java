@@ -8,10 +8,10 @@ class Solution {
                 count++;
             }
             else{
+                maxcount=Math.max(maxcount,count);
                 count=0;
             }
-            maxcount=Math.max(maxcount,count);
         }
-        return maxcount;
+        return Math.max(maxcount,count);
     }
 }
