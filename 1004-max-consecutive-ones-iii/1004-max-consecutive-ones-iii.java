@@ -8,7 +8,7 @@ class Solution {
             if(nums[r]==0){
                 countzero++;
             }
-            while(countzero>k){
+            if(countzero>k){
                 if(nums[left]==0){
                     countzero--;
                 }
