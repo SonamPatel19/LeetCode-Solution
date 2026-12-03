@@ -1,24 +1,20 @@
 class Solution {
     public int[] maxSlidingWindow(int[] nums, int k) {
-          int n=nums.length;
-          if(n==1){
-            return nums;
-          }
-          ArrayList<Integer>ans=new ArrayList<>();
-          Deque<Integer>q=new LinkedList<>();
-          for(int i=0;i<n;i++){
-            while(!q.isEmpty() && q.peekFirst()<=i-k){
-                 q.removeFirst();
+         int n=nums.length;
+         int[] res=new int[n-k+1];
+         Deque<Integer>dq=new LinkedList<>();
+         for(int right=0;right<n;right++){
+             while(!dq.isEmpty() && dq.peekFirst()<=right-k){
+                dq.pollFirst();
+             }
+            while(!dq.isEmpty() && nums[dq.peekLast()]<nums[right]){
+                dq.pollLast();
             }
-            while(!q.isEmpty() && nums[q.peekLast()]<=nums[i]){
-                   q.removeLast();
-            }
-
-            q.addLast(i);
-            if(i>=k-1){
-                ans.add(nums[q.peekFirst()]);
-            }
-          }
-        return ans.stream().mapToInt(Integer::intValue).toArray();
+             dq.addLast(right);
+             if(right>=k-1){
+                res[right-k+1]=nums[dq.peekFirst()];
+             }
+         }
+         return res;
     }
 }
