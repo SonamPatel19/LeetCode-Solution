@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0713-subarray-product-less-than-k) |
 | [0720-longest-word-in-dictionary](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0720-longest-word-in-dictionary) |
+| [0724-find-pivot-index](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0867-transpose-matrix) |
 | [0896-monotonic-array](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0904-fruit-into-baskets) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1314-matrix-block-sum](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/1314-matrix-block-sum) |
