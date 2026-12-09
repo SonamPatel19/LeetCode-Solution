@@ -1,31 +1,26 @@
 class Solution {
     public boolean validPalindrome(String s) {
         int n=s.length();
-        int i=0;
-        int j=n-1;
-        while(i<j){
-            if(s.charAt(i)!=s.charAt(j)){
-                if(isPalindrome(s,i+1,j)){
-                    return true;
-                }
-                if(isPalindrome(s,i,j-1)){
-                    return true;
-                }
-                return false;
-        }
-          i++;
-          j--;
+        int left=0;
+        int right=n-1;
+        while(left<right){
+            if(s.charAt(left)!=s.charAt(right)){
+                return isPalindrome(s,left+1,right)||isPalindrome(s,left,right-1);
+            }
+            left++;
+            right--;
         }
         return true;
     }
-    public boolean isPalindrome(String s,int i,int j){
-        while(i<j){
-            if(s.charAt(i)!=s.charAt(j)){
+
+    private boolean isPalindrome(String s,int left,int right){
+         while(left<right){
+             if(s.charAt(left)!=s.charAt(right)){
                 return false;
-            }
-            i++;
-            j--;
-        }
-        return true;
+             }
+             left++;
+             right--;
+         }
+         return true;
     }
 }
