@@ -4,23 +4,19 @@ class Solution {
         int count=0;
 
         for(int i=0;i<n;i++){
-            for(int j=i;j<n;j++){
-                if(isPalindrome(s,i,j)){
-                    count++;
-                }
-            }
+             count+=isPalindrome(s,i,i);
+             count+=isPalindrome(s,i,i+1);
         }
         return count;
     }
 
-    private boolean isPalindrome(String s,int left,int right){
-        while(left<=right){
-         if(s.charAt(left)!=s.charAt(right)){
-            return false;
-         }
-         left++;
-         right--;
-        }
-        return true;
+    private int isPalindrome(String s,int left,int right){
+         int count=0;
+         while(left>=0 && right<s.length() && s.charAt(left)==s.charAt(right)){
+              count++;
+              left--;
+              right++;
+    } 
+     return count;
     }
 }
