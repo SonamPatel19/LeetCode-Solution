@@ -1,28 +1,27 @@
 class Solution {
     public String longestPalindrome(String s) {
         int n=s.length();
-        String res="";
+        int start=0;
+        int end=0;
 
         for(int i=0;i<n;i++){
-            for(int j=i;j<n;j++){
-                if(isPalindrome(s,i,j)){
-                    if((j-i+1)>res.length()){
-                        res=s.substring(i,j+1);
-                    }
-                }
-            }
+             int odd=expand(s,i,i);
+             int right=expand(s,i,i+1);
+             int len=Math.max(odd,right);
+
+             if(len>(end-start)){
+                start=i-(len-1)/2;
+                end=i+(len)/2;
+             }
         }
-        return res;
+        return s.substring(start,end+1);
     }
 
-    private boolean isPalindrome(String s,int left,int right){
-           while(left<=right){
-             if(s.charAt(left)!=s.charAt(right)){
-                return false;
-             }
-             left++;
-             right--;
-           }
-           return true;
+    private int expand(String s,int left,int right){
+        while(left>=0 && right<s.length() && s.charAt(left)==s.charAt(right)){
+                left--;
+                right++;
+        }
+        return right-left-1;
     }
 }
