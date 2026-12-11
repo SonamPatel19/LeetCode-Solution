@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0410-split-array-largest-sum) |
+| [0647-palindromic-substrings](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0647-palindromic-substrings) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Greedy
 |  |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0451-sort-characters-by-frequency) |
+| [0647-palindromic-substrings](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0680-valid-palindrome-ii) |
 | [0720-longest-word-in-dictionary](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0720-longest-word-in-dictionary) |
 | [0796-rotate-string](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0796-rotate-string) |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0443-string-compression) |
+| [0647-palindromic-substrings](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0977-squares-of-a-sorted-array) |
