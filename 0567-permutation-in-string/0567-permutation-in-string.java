@@ -1,33 +1,32 @@
 class Solution {
     public boolean checkInclusion(String s1, String s2) {
         if(s1.length()>s2.length()) return false;
-
-        int[] freq1=new int[26];
-        int[] freq2=new int[26];
-
+        
+        HashMap<Character,Integer>map=new HashMap<>();
         for(char c:s1.toCharArray()){
-            freq1[c -'a']++;
+            map.put(c,map.getOrDefault(c,0)+1);
         }
 
         int left=0;
+        int count=s1.length();
         for(int right=0;right<s2.length();right++){
-            freq2[s2.charAt(right)-'a']++;
+           char ch=s2.charAt(right);
 
-            if(right-left+1>s1.length()){
-                freq2[s2.charAt(left)-'a']--;
-                left++;
-            }
+           int val=map.getOrDefault(ch,0);
+           if(val>0) count--;
+           map.put(ch,val-1);
 
-            if(right-left+1==s1.length()){
-                boolean ismatch=true;
-                for(int i=0;i<26;i++){
-                    if(freq2[i]!=freq1[i]){
-                        ismatch=false;
-                        break;
-                    }
-                }
-                 if (ismatch) return true;
-            }
+           if(count==0) return true;
+
+           if(right-left+1==s1.length()){
+             char leftChar=s2.charAt(left);
+
+             int leftVal=map.get(leftChar);
+             if(leftVal>=0) count++;
+             map.put(leftChar,leftVal+1);
+
+             left++;
+           }
         }
         return false;
     }
