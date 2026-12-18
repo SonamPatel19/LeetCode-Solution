@@ -1,50 +1,38 @@
 class Solution {
     public int shipWithinDays(int[] weights, int days) {
         int n=weights.length;
-        int low=max(weights);
-        int high=CalcSum(weights);
-        int ans=-1;
-        while(low<=high){
-            int mid=(low+high)/2;
-            int DaysReq=CalcDay(weights,mid);
-            if(DaysReq<=days){
-                ans=mid;
-                high=mid-1;
-            }
-            else{
-                low=mid+1;
-            }
-        }
-        return ans;
-    }
-    static int max(int[] weights){
-        int max=Integer.MIN_VALUE;
-        for(int i=0;i<weights.length;i++){
-            if(weights[i]>max){
-                max=weights[i];
-            }
-        }
-        return max;
-    }
-    static int CalcSum(int[] weights){
+        int left=0;
         int sum=0;
-        for(int i=0;i<weights.length;i++){
-            sum+=weights[i];
+        for(int capacity:weights){
+            sum+=capacity;
+            left=Math.max(left,capacity);
         }
-        return sum;
-    }
-    static int CalcDay(int[] weights,int mid){
-        int days=1;
-        int load=0;
-        for(int i=0;i<weights.length;i++){
-            if(load+weights[i]>mid){
-                days=days+1;
-                load=weights[i];
+         
+         int ans=left;
+        int right=sum;
+        while(left<=right){
+            int mid=left+(right-left)/2;
+
+            if(checkCapacity(weights,mid,days)){
+                ans=mid;
+                right=mid-1;
             }
             else{
-                load+=weights[i];
+                 left=mid+1;
             }
         }
-        return days;
+         return ans;
+    }
+    private boolean checkCapacity(int[] weights,int mid,int days){
+           int time=1;
+           int sum=0;
+           for(int i=0;i<weights.length;i++){
+               sum+=weights[i];
+               if(sum>mid){
+                 time++;
+                 sum=weights[i];
+               }
+           }
+           return time<=days;
     }
 }
