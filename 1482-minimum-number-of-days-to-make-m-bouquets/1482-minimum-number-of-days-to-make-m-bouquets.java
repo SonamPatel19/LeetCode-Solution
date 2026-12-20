@@ -29,12 +29,12 @@ class Solution {
           for(int i=0;i<bloomDay.length;i++){
               if(bloomDay[i]<=mid){
                 flower++;
-              }
               if(flower==k){
                 bouquets++;
                 flower=0;
               }
-              if(bloomDay[i]>mid){
+            }
+              else{
                 flower=0;
               }
           }
