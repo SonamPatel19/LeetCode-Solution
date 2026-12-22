@@ -1,12 +1,17 @@
 class Solution {
     public int splitArray(int[] nums, int k) {
-        int n=nums.length;
-        int low=Min(nums);
-        int high=sum(nums);
-        int ans=0;
+        int low=0;
+        int high=0;
+        for(int num:nums){
+            low=Math.max(low,num);
+            high+=num;
+        }
+         int ans=high;
+
         while(low<=high){
-            int mid=(low+high)/2;
-            if(cansplit(nums,mid,k)){
+            int mid=low+(high-low)/2;
+
+            if(canSplit(nums,mid,k)){
                 ans=mid;
                 high=mid-1;
             }
@@ -15,39 +20,20 @@ class Solution {
             }
         }
         return ans;
+        
     }
-    static int Min(int[] nums){
-        int min=Integer.MAX_VALUE;
-        for(int i=0;i<nums.length;i++){
-            if(nums[i]<min){
-                min=nums[i];
-            }
-        }
-        return min;
-    }
-    static int sum(int[] nums){
-        int sum=0;
-        for(int i=0;i<nums.length;i++){
-            sum+=nums[i];
-        }
-        return sum;
-    }
-    static boolean cansplit(int[] nums,int mid,int k){
-        int splitarr=1;
-        int sum=0;
-        for(int i=0;i<nums.length;i++){
-            if(nums[i]>mid) return false;
-            if(sum+nums[i]>mid){
-                splitarr+=1;
-                sum=nums[i];
-            }
-            else{
-                sum+=nums[i];
-            }
-        }
-        if(splitarr>k) {
-            return false;
-        }
-           return true;
+    private boolean canSplit(int[] nums,int mid,int k){
+          int count=1;
+          int sum=0;
+          for(int num:nums){
+             if(num+sum<=mid){
+                sum+=num;
+             }
+             else{
+                count++;
+                sum=num;
+             }
+          }
+          return count<=k;
     }
 }
