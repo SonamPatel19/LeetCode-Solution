@@ -1,12 +1,10 @@
 class StockSpanner {
-
     Stack<Integer>prices;
     Stack<Integer>spans;
 
     public StockSpanner() {
         prices=new Stack<>();
         spans=new Stack<>();
-        
     }
     
     public int next(int price) {
