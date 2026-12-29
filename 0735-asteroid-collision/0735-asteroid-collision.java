@@ -1,43 +1,26 @@
 class Solution {
     public int[] asteroidCollision(int[] asteroids) {
          int n=asteroids.length;
-         ArrayList<Integer>list=new ArrayList<>();
-         for(int i:asteroids){
-            list.add(i);
-         }
 
-         int i=0;
+         Stack<Integer>stack=new Stack<>();
 
-         while(i<list.size()-1){
-             int a=list.get(i);
-             int b=list.get(i+1);
-             if(a>0 && b<0){
-                if(Math.abs(a)>Math.abs(b)){
-                    list.remove(i+1);
+         for(int a:asteroids){
+             while(!stack.isEmpty() && a<0 && stack.peek()>0 && stack.peek()<-a){
+                stack.pop();
+             }
+             if(!stack.isEmpty() && a<0 && stack.peek()>0){
+                if(stack.peek()==-a){
+                    stack.pop();
                 }
-                else if(Math.abs(b)>Math.abs(a)){
-                     list.remove(i);
-                     if(i>0){
-                    i-=1;
-                }
-                }
-                else{
-                    list.remove(i+1);
-                    list.remove(i);
-                    if(i>0){
-                    i-=1;
-                }
-                }
-                
              }
              else{
-                i++;
+                stack.push(a);
              }
          }
-         int[] ans=new int[list.size()];
-         for(int j=0;j<list.size();j++){
-            ans[j]=list.get(j);
+         int[] ans=new int[stack.size()];
+         for(int i=stack.size()-1;i>=0;i--){
+            ans[i]=stack.pop();
          }
-         return ans;
+        return ans;
     }
 }
