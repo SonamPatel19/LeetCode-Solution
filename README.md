@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [0227-basic-calculator-ii](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0268-missing-number) |
 | [0523-continuous-subarray-sum](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0523-continuous-subarray-sum) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0208-implement-trie-prefix-tree) |
+| [0227-basic-calculator-ii](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0344-reverse-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0143-reorder-list) |
+| [0227-basic-calculator-ii](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/SonamPatel19/LeetCode-Solution/tree/master/0503-next-greater-element-ii) |
