@@ -1,42 +1,35 @@
 class Solution {
     public int calculate(String s) {
         int n=s.length();
-        List<Integer>nums=new ArrayList<>();
-        List<Character>op=new ArrayList<>();
+        Stack<Integer>stack=new Stack<>();
         int num=0;
-        for(char ch:s.toCharArray()){
-            if(ch==' ') continue;
-
+        int op='+';
+        for(int i=0;i<=n;i++){
+            char ch=(i==n)?'+':s.charAt(i);
             if(Character.isDigit(ch)){
-                num=num*10+(ch-'0');
+                num=(num*10)+(ch-'0');
             }
-            else{
-                nums.add(num);
-                op.add(ch);
+            else if(ch!=' '){
+                if(op=='+'){
+                    stack.push(num);
+                }
+                else if(op=='-'){
+                    stack.push(-num);
+                }
+                else if(op=='*'){
+                    stack.push(stack.pop()*num);
+                }
+                else if(op=='/'){
+                    stack.push(stack.pop()/num);
+                }
+                op=ch;
                 num=0;
             }
         }
-        nums.add(num);
-
-    
-        for(int i=0;i<op.size();){
-            if(op.get(i)=='*'||op.get(i)=='/'){
-               int a=nums.get(i);
-               int b=nums.get(i+1);
-               int result=(op.get(i)=='*')?a*b:a/b;
-               
-               nums.set(i,result);
-               nums.remove(i+1);
-               op.remove(i);
-            }else{
-                i++;
-            }
+        int ans=0;
+        while(!stack.isEmpty()){
+            ans+=stack.pop();
         }
-        int result=nums.get(0);
-        for(int i=0;i<op.size();i++){
-          if (op.get(i)=='+') result+=nums.get(i+1);
-          else  result-=nums.get(i+1);
-        }
-        return result;
+        return ans;  
     }
 }
